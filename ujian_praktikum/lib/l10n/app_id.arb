@@ -1,0 +1,18 @@
+{
+  "@@locale": "id",
+  "appTitle": "Barang Hilang & Ditemukan",
+  "addItem": "Lapor Barang",
+  "delete": "Hapus",
+  "itemName": "Nama Barang",
+  "description": "Deskripsi",
+  "category": "Kategori",
+  "lost": "Hilang",
+  "found": "Ditemukan",
+  "status": "Status",
+  "claimed": "Sudah Diambil",
+  "unclaimed": "Belum Diambil",
+  "location": "Lokasi",
+  "darkMode": "Mode Gelap",
+  "enterItemName": "Masukkan nama barang",
+  "enterDescription": "Masukkan deskripsi barang"
+}

@@ -1,0 +1,18 @@
+{
+  "@@locale": "en",
+  "appTitle": "Lost & Found Items",
+  "addItem": "Report Item",
+  "delete": "Delete",
+  "itemName": "Item Name",
+  "description": "Description",
+  "category": "Category",
+  "lost": "Lost",
+  "found": "Found",
+  "status": "Status",
+  "claimed": "Claimed",
+  "unclaimed": "Unclaimed",
+  "location": "Location",
+  "darkMode": "Dark Mode",
+  "enterItemName": "Enter item name",
+  "enterDescription": "Enter item description"
+}
